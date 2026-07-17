@@ -1,0 +1,53 @@
+# CTF Web Exploitation Lab - launches all 10 challenges at once.
+# Run:  docker compose up --build
+# Each challenge is reachable on its own port on localhost.
+services:
+  ch01-source-inspector:
+    build: ./challenges/01-source-inspector
+    ports: ["5001:5000"]
+    restart: unless-stopped
+
+  ch02-robots:
+    build: ./challenges/02-robots
+    ports: ["5002:5000"]
+    restart: unless-stopped
+
+  ch03-cookie-monster:
+    build: ./challenges/03-cookie-monster
+    ports: ["5003:5000"]
+    restart: unless-stopped
+
+  ch04-secret-agent:
+    build: ./challenges/04-secret-agent
+    ports: ["5004:5000"]
+    restart: unless-stopped
+
+  ch05-sqli-login:
+    build: ./challenges/05-sqli-login
+    ports: ["5005:5000"]
+    restart: unless-stopped
+
+  ch06-command-injection:
+    build: ./challenges/06-command-injection
+    ports: ["5006:5000"]
+    restart: unless-stopped
+
+  ch07-path-traversal:
+    build: ./challenges/07-path-traversal
+    ports: ["5007:5000"]
+    restart: unless-stopped
+
+  ch08-idor:
+    build: ./challenges/08-idor
+    ports: ["5008:5000"]
+    restart: unless-stopped
+
+  ch09-ssti:
+    build: ./challenges/09-ssti
+    ports: ["5009:5000"]
+    restart: unless-stopped
+
+  ch10-jwt-none:
+    build: ./challenges/10-jwt-none
+    ports: ["5010:5000"]
+    restart: unless-stopped
